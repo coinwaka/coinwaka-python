@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "coinwaka"
+version = "1.0.0"
+description = "Official Python SDK for the Coinwaka Pay API."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["coinwaka", "payments", "crypto", "mpesa", "usdt", "payment-gateway"]
+authors = [{ name = "Coinwaka" }]
+dependencies = []
+
+[project.urls]
+Homepage = "https://developers.coinwaka.com"
+
+[tool.hatch.build.targets.wheel]
+packages = ["coinwaka"]
